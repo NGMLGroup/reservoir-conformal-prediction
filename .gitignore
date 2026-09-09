@@ -1,2 +1,32 @@
-# macOS 
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Local machine config, generated on first import from configs/default_config.yaml.
+# Keep it out of git: it is where Neptune/W&B credentials end up.
+reservoir_conformal_prediction/src/config.yaml
+
+# Experiment outputs. The pre-trained runs under logs/base/ are tracked on
+# purpose (see README); everything else Hydra writes is not.
+reservoir_conformal_prediction/logs/*
+!reservoir_conformal_prediction/logs/base/
+reservoir_conformal_prediction/outputs/
+reservoir_conformal_prediction/multirun/
+wandb/
+lightning_logs/
+
+# OS / editor cruft
 .DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.swp
