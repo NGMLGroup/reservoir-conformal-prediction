@@ -2,7 +2,7 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2510.05060-b31b1b.svg?)](https://arxiv.org/abs/2510.05060)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![ICLR](https://img.shields.io/badge/ICLR-2026-green.svg?style=flat-square)](https://openreview.net/forum?id=kOu3-S3wJ7)
+[![ICLR](https://img.shields.io/badge/ICLR-2026-green.svg?style=flat-square)](https://openreview.net/forum?id=WGqibe5H3W)
 
 <p align=center>
 	<img src="./assets/rescp2k.gif" alt="{ResCP}"/>
@@ -147,9 +147,9 @@ reservoir_conformal_prediction/
 
 ## 📏 Metrics
 
-- **Coverage gap** `ΔCov = 100 · (1(yₜ ∈ Ĉ(ŷₜ)) − (1−α))`
-- **PI width** `q̂^{1−α/2} − q̂^{α/2}`
-- **Winkler score** — PI width plus a `2/α`-weighted penalty for observations outside
+- **Coverage gap** $\Delta C = 100 · (1(y_t \in \hat{C}(ŷ_t)) - (1-\alpha))$
+- **PI width** $q̂^{1−\alpha/2} − q̂^{\alpha/2}$
+- **Winkler score** — PI width plus a $2\alpha$-weighted penalty for observations outside
   the interval
 
 All three are masked: invalid (missing) target entries never contribute.
@@ -165,6 +165,10 @@ All three are masked: invalid (missing) target entries never contribute.
   year      = {2026}
 }
 ```
+
+## Poster
+
+[![Poster](./assets/rescp_poster.png)](./assets/rescp_poster.png)
 
 ## ⚖️ License
 
